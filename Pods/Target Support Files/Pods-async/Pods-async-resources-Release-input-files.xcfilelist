@@ -1,0 +1,3 @@
+${PODS_ROOT}/Target Support Files/Pods-async/Pods-async-resources.sh
+${PODS_CONFIGURATION_BUILD_DIR}/MidtransCoreKit/MidtransCoreKit.bundle
+${PODS_CONFIGURATION_BUILD_DIR}/MidtransKit/MidtransKit.bundle

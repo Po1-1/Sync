@@ -1,0 +1,23 @@
+PODS:
+  - MidtransCoreKit (1.29.0)
+  - MidtransKit (1.29.0):
+    - MidtransCoreKit (= 1.29.0)
+    - MidtransKit/UI (= 1.29.0)
+  - MidtransKit/UI (1.29.0):
+    - MidtransCoreKit (= 1.29.0)
+
+DEPENDENCIES:
+  - MidtransKit
+
+SPEC REPOS:
+  trunk:
+    - MidtransCoreKit
+    - MidtransKit
+
+SPEC CHECKSUMS:
+  MidtransCoreKit: c41477750d9ede561a4662d851d603061a67043a
+  MidtransKit: fb9ccb135c7dd74d88bd19c267e19000b5981e57
+
+PODFILE CHECKSUM: ab27998a2c6fe42b6bac4a6dc79038050dfd40ed
+
+COCOAPODS: 1.16.2
